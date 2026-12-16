@@ -39,4 +39,4 @@ FI = file inclusion, FW = file write, FM = file move/copy, FD = file delete, FR 
 | wordpress | WordPress/WordPress | 20 | 0 | 17 | 0 | 1 | 0 | 2 | 0 |
 | yii | yiisoft/yii | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
 | zendframework | zendframework/zendframework | 17 | 0 | 6 | 0 | 3 | 0 | 5 | 3 |
-| **Total** | | **322** | **37** | **53** | **43** | **76** | **1** | **93** | **34** |
+| **Total** | | **322** | **37** | **53** | **43** | **74** | **1** | **85** | **29** |
